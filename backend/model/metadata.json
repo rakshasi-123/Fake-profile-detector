@@ -1,0 +1,28 @@
+{
+  "feature_names": [
+    "profile_pic",
+    "nums_length_username",
+    "fullname_words",
+    "description_length",
+    "external_URL",
+    "private",
+    "posts",
+    "followers",
+    "follows"
+  ],
+  "accuracy": 1.0,
+  "n_samples": 151,
+  "n_fake": 76,
+  "n_real": 75,
+  "feature_importances": {
+    "profile_pic": 0.1301,
+    "nums_length_username": 0.281,
+    "fullname_words": 0.0,
+    "description_length": 0.19,
+    "external_URL": 0.0,
+    "private": 0.0,
+    "posts": 0.14,
+    "followers": 0.2506,
+    "follows": 0.0083
+  }
+}
